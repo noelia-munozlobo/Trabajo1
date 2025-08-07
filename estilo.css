@@ -1,0 +1,14 @@
+body{
+text-align: center;
+font-family: 'Courier New', Courier, monospace;
+background-image: url(imagen/photo-1464618663641-bbdd760ae84a.jpg);
+background-size: cover;
+}
+
+.titulo{color: rgb(143, 143, 222);
+text-align: center;
+}
+
+   
+.button{border-radius: 10px;}
+
